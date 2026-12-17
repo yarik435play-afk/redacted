@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "redacteddisc",
+	"version": "${version}",
+	"name": "REDACTED Disc",
+	"description": "Adds the REDACTED music disc. It can drop when you use a Totem of Undying.",
+	"authors": ["You"],
+	"license": "All-Rights-Reserved",
+	"icon": "assets/redacteddisc/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.example.redacteddisc.RedactedDiscMod"]
+	},
+	"mixins": ["redacteddisc.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

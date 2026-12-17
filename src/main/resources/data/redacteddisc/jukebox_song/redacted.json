@@ -1,0 +1,8 @@
+{
+	"sound_event": "redacteddisc:music_disc.redacted",
+	"description": {
+		"text": "REDACTED"
+	},
+	"length_in_seconds": 119.0,
+	"comparator_output": 10
+}

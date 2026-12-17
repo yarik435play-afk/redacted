@@ -1,0 +1,10 @@
+{
+	"music_disc.redacted": {
+		"sounds": [
+			{
+				"name": "redacteddisc:records/redacted",
+				"stream": true
+			}
+		]
+	}
+}
